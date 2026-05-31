@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# Vite
+.vite/
+
+# Claude
+.claude/
+
+# Playwright MCP
+.playwright-mcp/
+
+# Pre-existing files (not part of this project)
+*.pptx
+*.pdf
+*.docx
+*.png
+*.zip
+PPT_polish_notes.md
+README_Project_PPT.md
+PINN_semiconductor_device_simulation/
+PINN_semiconductor_device_simulation.zip
+copy_PINN_semiconductor_device_simulation/
+"copy_PINN_semiconductor_device_simulation /"
+copy_PINN_semiconductor_device_simulation*
+Homework4*
+wechat_cover.png
+Gmail*
+公众号推文_*
+当前日期时间*
+
